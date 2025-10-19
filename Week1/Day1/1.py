@@ -57,4 +57,3 @@
 # → Variables can change types unexpectedly
 
 
-Badge Completed
