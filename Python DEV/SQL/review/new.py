@@ -1,0 +1,3 @@
+CTE
+UNPIVOTWINDOW FUNCTIONS
+INDEXESQuery optimization insql
